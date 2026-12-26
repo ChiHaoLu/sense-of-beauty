@@ -3,6 +3,7 @@
   "pages": [
     "street",
     "person",
-    "phone"
+    "phone",
+    "gr"
   ]
 }
