@@ -15,6 +15,7 @@ title: "派對遊戲"
     - 猜 Logo
     - 猜謎因
     - https://youtu.be/J3Pd_EHeOrU?si=U2-YhKh4Lv51IzxM
+    - 猜猜這是哪個品牌的店面: https://www.youtube.com/shorts/FKfkDXXJoek
 - 猜歌遊戲
 - https://www.instagram.com/reel/C91vrSSyjwh/?igsh=ZXlxczJ0aTd5OWw5
 - https://youtu.be/SfD-Iu2fmbY?si=TfDTckderEs_DkP_
