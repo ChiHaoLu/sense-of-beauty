@@ -19,6 +19,22 @@ title: "Person Cap"
 - [測光模式](https://www.instagram.com/reel/DaeysZPtMfc/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==)
 - [皮膚白 白平衡](https://www.instagram.com/reel/DZ6NK4UKpVB/?igsh=cHl2aHNueTA3b3lk)
 
+### 如何透過手的透光來判斷光線好不好
+
+攝影師把手伸在鏡頭前：
+
+**1. 順光的時候（打叉）**
+手看起來不透光，臉被太陽直射。畫面字幕寫這樣會：
+- 暴露骨相缺點
+- 順光光線太硬
+- 皮膚溝壑明顯
+
+**2. 轉到逆光／側逆光的時候（打勾）**
+當手開始透出紅紅的肉色，代表光線從模特兒背後打過來。這時候字幕說：
+- 皮膚自動磨皮
+- 光線變得透亮
+- 這個時候怎麼拍都出片
+
 ## 後期
 - [照片調色](https://www.instagram.com/reel/DW-SXnsiihS/?igsh=MTlpZXJldDlvMXJneQ==)
 - [Lightroom 調色教學！教你調出好看的人像照片 - 進階篇](https://www.youtube.com/watch?v=lFzEjOdW-1k)
